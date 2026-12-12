@@ -111,7 +111,7 @@ jobs:
           PGC_TEST_ROOT_TOKEN: pgcustodian
           VAULT_ADDR: http://127.0.0.1:8200
       - name: Check test coverage
-        uses: vladopajic/go-test-coverage@6890500b00a7e5862e54662c04ea9fa7c799ce1e # v2.23.0
+        uses: vladopajic/go-test-coverage@ea9375dbb658d88563d407afcf2a02463c81edea # v2.23.1
         with:
           config: .testcoverage.yml
           profile: cover.out
